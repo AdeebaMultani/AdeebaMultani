@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Adeeba 👋
 
-<!--
-**AdeebaMultani/AdeebaMultani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- Python Developer
+- Learning Full-Stack Development
+- Exploring Django and Web Technologies
+- Building projects to strengthen problem-solving skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+
+- Python
+- Django
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+## Goals
+
+- Become a Full-Stack Developer
+- Contribute to Open Source
+- Build impactful software solutions
+
+## Connect With Me
+
+- GitHub: github.com/AdeebaMultani
